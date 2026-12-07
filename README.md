@@ -12,9 +12,10 @@ PySide6 interface. It ships as **one standalone `.exe`**.
 | 2 | Area between `f(x) = x² + 2` and `g(x) = 2x + 2` | **A = 4/3** |
 | 3 | Area under `f(x) = 2 sin(x)` on `[0, π]` | **A = 4** |
 
-## Running the ready-made EXE
+## Running the EXE
 
-`dist\IntegralAreaCalculator.exe` is the whole application. Copy it to any Windows 10/11
+The EXE is not stored in this repository. Build it with `.\build.ps1` (see
+[Building the EXE](#building-the-exe)); the result, `dist\IntegralAreaCalculator.exe`, is the whole application. Copy it to any Windows 10/11
 (64-bit) computer and double-click it. You do not need Python or any libraries. The first launch takes a few
 seconds because the single-file EXE unpacks itself to a temporary folder.
 
